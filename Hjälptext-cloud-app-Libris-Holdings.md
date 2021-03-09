@@ -4,11 +4,15 @@ Cloud appen _Libris holdings_ har utvecklats av KTH:s bibliotek och använder [L
 ## Funktion
 För vyer med bibliografisk information i Alma (t.ex. träfflista, record view) söks och visas motsvarande bestånd från Libris.
 
+### Matchning 
 Matchning mot Libris görs på följande sätt: 
+
 * I första hand: Om prefix (LIBRIS) eller (SE-LIBR) finns i 035 så kollas detta ID som Libris-ID. 
 * I andra hand: Om prefix (LibrisIII) finns eller om det finns ett ospecificerat ID i 035 (d.v.s. ett ID som saknar prefix), så kollas det som LibrisIII.
 
-Följande delfält hämtas.
+### Delfält
+Följande delfält hämtas och visas från Libris:
+
 * 852 #c
 * 852 #h
 * 852 #j
@@ -19,19 +23,12 @@ Följande delfält hämtas.
 
 Läs mer om [Libris beståndsregistrering](https://libris.kb.se/katalogisering/help/workflow-holding)
 
-Metadataeditor
-Record view (MARC). Dvs "läsvyn" för MARC-post vid träfflista
-Holdings: holdings-lista, record view MARC, metadata editor.
-Item: item-lista och itempost.
-Träfflista? Om vi kan visa för träfflista så behöver vi även visa titel från Libris.
-
-Appen söker efter bestånd i Libris utifrån det Libris-ID som den hittar i MARC i Alma. Vanligen finns detta i 035 med prefix (LIBRIS) eller ()
-
-De ID:n som används i sökningen är antingen LibrisID eller LibrisIII ID som det förekommer i MARC-posten (035). Om det inte finns något ID i 035 som kan identifieras
-
+### Nya Metadataeditorn
 Notera att för den nya Metadata editorn är stödet för cloud apps bristande. Appen "förlorar kontakten" med innehållet i poster som visas i nya metadata editorn. Förbättrade stöd finns i framtida road map och planeras enligt Ex Libris för framtida release.
 
-## Konfigurera Sigel
+## Konfiguration 
+
+### Sigel
 ![Klicka på skiftnyckeln för att konfigurera sigel](https://kth.box.com/shared/static/3g9d4igdo2zgk0pg0fcrb3cs0i85slpc.png)
 
 För att konfigurera Sigel:
@@ -41,6 +38,10 @@ För att konfigurera Sigel:
 Notera
 * Du behöver vara _General systems administrator_ för att ändra sigel.
 * Bestånd från Libris söks _endast_ för de sigler som lagts in.
+
+### Libris URL
+Ange 
+
 
 ## Felmeddelanden 
 
