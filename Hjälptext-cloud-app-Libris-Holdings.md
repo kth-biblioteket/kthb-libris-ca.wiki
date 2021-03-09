@@ -4,9 +4,9 @@ Cloud appen _Libris holdings_ har utvecklats av KTH:s bibliotek och använder [L
 ## Funktion
 För vyer med bibliografisk information i Alma (t.ex. träfflista, record view) söks och visas motsvarande bestånd från Libris.
 
-Matchning mot Libris görs på Libris-ID och LibrisIII: 
-* Om prefix (LIBRIS) eller (SE-LIBR) finns i 035 så kollas detta ID som Libris-ID. 
-* Om prefix (LibrisIII) finns eller om det finns ett ospecificerat ID i 035 (d.v.s. ett ID som saknar prefix), så kollas det som LibrisIII.
+Matchning mot Libris görs på följande sätt: 
+* I första hand: Om prefix (LIBRIS) eller (SE-LIBR) finns i 035 så kollas detta ID som Libris-ID. 
+* I andra hand: Om prefix (LibrisIII) finns eller om det finns ett ospecificerat ID i 035 (d.v.s. ett ID som saknar prefix), så kollas det som LibrisIII.
 
 Följande delfält hämtas.
 * 852 #c
