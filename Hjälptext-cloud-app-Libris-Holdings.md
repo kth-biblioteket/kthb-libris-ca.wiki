@@ -4,6 +4,9 @@ Cloud appen _Libris holdings_ har utvecklats av KTH:s bibliotek och använder [L
 ## Funktion
 För vyer med bibliografisk information i Alma (t.ex. träfflista, record view) söks och visas motsvarande bestånd från Libris.
 
+För att använda Cloud apps i Alma behöver de vara aktiverade av systemadministratör. Klicka på symbolen för Cloud apps i Alma och sök fram _Libris holdings_, antingen 
+
+
 ### Matchning 
 Matchning mot Libris görs på följande sätt: 
 
@@ -11,7 +14,7 @@ Matchning mot Libris görs på följande sätt:
 * I andra hand: Om prefix (LibrisIII) finns eller om det finns ett ospecificerat ID i 035 (d.v.s. ett ID som saknar prefix), så kollas det som LibrisIII.
 
 ### Delfält
-Följande delfält hämtas och visas från Libris:
+För närvarande hämtas och visas följande delfält från Libris:
 
 * 852 #c
 * 852 #h
@@ -21,12 +24,15 @@ Följande delfält hämtas och visas från Libris:
 * 866 #a
 * 866 #z
 
-Läs mer om [Libris beståndsregistrering](https://libris.kb.se/katalogisering/help/workflow-holding)
+Mer om [Libris beståndsregistrering](https://libris.kb.se/katalogisering/help/workflow-holding)
 
 ### Nya Metadataeditorn
-Notera att för den nya Metadata editorn är stödet för cloud apps bristande. Appen "förlorar kontakten" med innehållet i poster som visas i nya metadata editorn. Förbättrade stöd finns i framtida road map och planeras enligt Ex Libris för framtida release.
+Notera att för den nya Metadata editorn är stödet för cloud apps bristande. Appen "förlorar kontakten" med innehållet i poster som visas i nya metadataeditorn. Förbättrat stöd finns i road map och planeras enligt Ex Libris för framtida release.
+
+I många fall kan du ändå se bestånd från Libris för aktuell post i cloud appen, om t.ex. en träfflista ligger kvar sedan en tidigare sökning. Verifiera att du tittar på rätt post genom att jämföra
 
 ## Konfiguration 
+Du behöver vara _General systems administrator_ för att ändra sigel
 
 ### Sigel
 ![Klicka på skiftnyckeln för att konfigurera sigel](https://kth.box.com/shared/static/3g9d4igdo2zgk0pg0fcrb3cs0i85slpc.png)
@@ -35,13 +41,14 @@ För att konfigurera Sigel:
 * Klicka på de tre punkterna för att visa menyn
 * Klicka på skiftnyckeln
 
-Notera
-* Du behöver vara _General systems administrator_ för att ändra sigel.
-* Bestånd från Libris söks _endast_ för de sigler som lagts in.
+Notera att bestånd från Libris _endast_ söks för de sigler som har lagts in.
 
 ### Libris URL
-Ange 
+Ange https://libris.kb.se eller för Libris testmiljö https://libris-qa.kb.se/
 
+### Proxy URL
+
+Proxy URL används inte för tillfället och lämnas tomt. Detta kan komma att användas i en framtida version.
 
 ## Felmeddelanden 
 
