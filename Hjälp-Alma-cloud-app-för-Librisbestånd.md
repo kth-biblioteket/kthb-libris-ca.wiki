@@ -1,0 +1,65 @@
+# Om appen
+Cloud appen _Libris holdings_ har utvecklats av KTH:s bibliotek och använder [Libris api:er](https://github.com/libris/librisxl/blob/develop/rest/API_sv.md).
+
+## Funktion
+För vyer med bibliografisk information i Alma (träfflista, enskilda poster) söks och visas motsvarande bestånd från Libris. Eftersom sökningen görs mot Libris ger framförallt sökning på _Physical titles_ och _Physical items_ träffar. _All titles_ går förstås också bra, men ger förmodligen rätt många _No Libris ID found in Alma record_ eftersom även elektroniskt material inkluderas.
+
+För att kunna använda _Libris holdings _ behöver Cloud apps vara aktiverat i Alma av systemadministratör och själva appen ska vara konfigurerad (se nedan). 
+
+Klicka på symbolen för Cloud apps i Alma och klicka på _Libris holdings_. Första gången du använder appen behöver du söka fram den under _Available apps_ och klicka på _install_. Efter det finns den tillgänglig under _Installed apps_. Klicka på häftstiftsikonen så visas appen kontinuerligt, notera dock att den inställningen behöver göras om vid ny session. 
+
+## Konfiguration 
+Du behöver vara _General systems administrator_ för att ändra sigel
+
+### Sigel
+![Klicka på skiftnyckeln för att konfigurera sigel](https://kth.box.com/shared/static/3g9d4igdo2zgk0pg0fcrb3cs0i85slpc.png)
+
+För att konfigurera Sigel:
+* Klicka på de tre punkterna för att visa menyn
+* Klicka på skiftnyckeln
+
+Notera att bestånd från Libris _endast_ söks för de sigler som har lagts in. Om träff finns i Libris, men _konfigurerade_ sigel inte har något bestånd visas _No holdings were found for the configured sigels_
+
+### Libris URL
+Ange https://libris.kb.se eller för Libris testmiljö https://libris-qa.kb.se/
+
+### Proxy URL
+
+Proxy URL används inte för tillfället och lämnas tomt. Detta kan komma att användas i en framtida version.
+
+### Matchning 
+Matchning mot Libris görs på följande sätt: 
+
+* I första hand: Om prefix (LIBRIS) eller (SE-LIBR) finns i 035 så kollas detta ID som Libris-ID. 
+* I andra hand: Om prefix (LibrisIII) finns eller om det finns ett ospecificerat ID i 035 (d.v.s. ett ID som saknar prefix), så kollas det som LibrisIII.
+
+### Delfält
+För närvarande hämtas och visas följande delfält från Libris:
+
+* 852 #c
+* 852 #h
+* 852 #j
+* 852 #l
+* XXX #x copyNumber
+* 866 #a
+* 866 #z
+
+Mer om [Libris beståndsregistrering](https://libris.kb.se/katalogisering/help/workflow-holding)
+
+### Nya Metadataeditorn
+Notera att för den nya Metadata editorn är stödet för cloud apps bristande. Appen "förlorar kontakten" med innehållet i poster som visas i nya metadataeditorn. Förbättrat stöd finns enligt Ex Libris i road map och planeras för framtida release.
+
+I de flesta fall kan du ändå se bestånd från Libris för aktuell post i cloud appen, om t.ex. en träfflista ligger kvar sedan en tidigare sökning. Verifiera att du tittar på rätt post genom att jämföra ID i postens 035-fält och det ID som visas i appen vid _Holdings for ID XXXXXXX_.
+
+## Felmeddelanden 
+
+Se även ovan hur matchning mot Libris görs.
+
+**No holdings were found for the configured sigels**
+Inget bestånd i Libris hittas för aktuellt ID. Notera att endast konfigurerade sigler kollas.
+
+**No Libris ID found in Alma record**
+Inget 035 alls eller inget Libris/LibrisIII-ID hittas i 035.
+
+*No match for the ID from the Alma record*
+Ingen träff i Libris för aktuellt ID. Vanligaste orsaken är nog att odefinierade ID:n i 035 kollas eftersom vissa bibliotek har LibrisIII på det viset. Eftersom andra ID:n kan förekomma ospecificerade i 035 ger ett sådant ID inte alltid träff.
