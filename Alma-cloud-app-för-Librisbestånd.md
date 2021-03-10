@@ -3,14 +3,14 @@ Cloud appen _Libris holdings_ har utvecklats av KTH:s bibliotek och använder [L
 
 För vyer med bibliografisk information i Alma (träfflista, enskilda poster) söks och visas motsvarande bestånd från Libris.
 
-Eftersom sökningen görs mot Libris ger framförallt sökning på _Physical titles_ och _Physical items_ träffar. _All titles_ går förstås också bra, men ger förmodligen rätt många _No Libris ID found in Alma record_ eftersom även elektroniskt material inkluderas.
+Eftersom sökningen görs mot Libris är det framförallt sökning på _Physical titles_ och _Physical items_ som ger träffar. _All titles_ går förstås också bra, men ger förmodligen rätt många _No Libris ID found in Alma record_ eftersom även elektroniskt material då inkluderas.
 
-## Använda appen
 För att kunna använda _Libris holdings_ behöver Cloud apps vara aktiverat i Alma av systemadministratör och själva appen ska vara konfigurerad (se nedan).
 
+## Använda appen
 Klicka på symbolen för _Cloud apps_ i Alma och klicka sedan på _Libris holdings_. Första gången du använder appen behöver du söka fram den under _Available apps_ och klicka på _install_. Efter det finns den tillgänglig under _Installed apps_.
 
-Klicka på häftstiftsikonen för att visa Cloud app-fönstret kontinuerligt. Denna inställning behöver göras om vid ny session.
+Klicka på häftstiftsikonen så visas Cloud app-fönstret kontinuerligt. Denna inställning behöver göras om vid ny session.
 
 [Läs mer om Cloud apps hos Ex Libris](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/050Administration/050Configuring_General_Alma_Functions/Configuring_Cloud_Apps)
 
@@ -34,7 +34,7 @@ Exempel:
 Mer om [Libris beståndsregistrering](https://libris.kb.se/katalogisering/help/workflow-holding)
 
 ### Nya Metadataeditorn
-Notera att för den nya Metadataeditorn är stödet för Cloud apps bristande. Appen "förlorar kontakten" med innehållet i poster som visas. Förbättrat stöd finns enligt Ex Libris i road map och planeras för framtida release.
+Notera att för den nya Metadataeditorn är Cloud app-stödet bristande. Appen "förlorar kontakten" med innehållet i poster som visas. Förbättrat stöd finns enligt Ex Libris i road map och planeras för framtida release.
 
 I de flesta fall kan du ändå se bestånd från Libris för aktuell post i cloud appen, t.ex. om en träfflista ligger kvar sedan en tidigare sökning. Verifiera att du tittar på rätt post genom att jämföra ID i postens 035-fält och det ID som visas i appen vid _Holdings for ID XXXXXXX_.
 
@@ -47,7 +47,7 @@ För att konfigurera:
 * Lägg till information enligt nedan.
 * Klicka på _Save_.
 
-![Klicka på skiftnyckeln för att konfigurera](https://kth.box.com/shared/static/3g9d4igdo2zgk0pg0fcrb3cs0i85slpc.png)
+![Klicka på skiftnyckeln för att konfigurera](https://raw.githubusercontent.com/kth-biblioteket/kthb-libris-ca/main/cloudapp/src/assets/help_1.png)
 
 ### Sigel
 Klicka på _Add sigel_ och lägg till ditt biblioteks sigler.
