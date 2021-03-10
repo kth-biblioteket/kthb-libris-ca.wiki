@@ -1,1 +1,2 @@
-Welcome to the kthb-libris-ca wiki!
+* [Information på svenska](https://github.com/kth-biblioteket/kthb-libris-ca/wiki/Alma-cloud-app-f%C3%B6r-Librisbest%C3%A5nd)
+* [Information in English](https://github.com/kth-biblioteket/kthb-libris-ca/wiki/Help)
