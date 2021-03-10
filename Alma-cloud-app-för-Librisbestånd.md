@@ -19,8 +19,8 @@ För varje träff från Libris visas länk till den bibliografiska posten som ru
 
 ![Länkar till Libris katalogisering ](https://raw.githubusercontent.com/kth-biblioteket/kthb-libris-ca/main/cloudapp/src/assets/help_2.png)
 
-### Delfält
-För närvarande hämtas och visas information från följande delfält:
+### Delfält från beståndsposten
+För närvarande hämtas och visas information från följande delfält från beståndsposten i Libris:
 
 * 852 #c
 * 852 #h
