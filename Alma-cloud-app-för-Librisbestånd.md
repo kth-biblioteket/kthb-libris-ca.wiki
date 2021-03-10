@@ -1,11 +1,11 @@
 # Om appen
 Cloud appen _Libris holdings_ har utvecklats av KTH:s bibliotek och använder [Libris api:er](https://github.com/libris/librisxl/blob/develop/rest/API_sv.md).
 
-## Funktion
 För vyer med bibliografisk information i Alma (träfflista, enskilda poster) söks och visas motsvarande bestånd från Libris.
 
 Eftersom sökningen görs mot Libris ger framförallt sökning på _Physical titles_ och _Physical items_ träffar. _All titles_ går förstås också bra, men ger förmodligen rätt många _No Libris ID found in Alma record_ eftersom även elektroniskt material inkluderas.
 
+## Använda appen
 För att kunna använda _Libris holdings_ behöver Cloud apps vara aktiverat i Alma av systemadministratör och själva appen ska vara konfigurerad (se nedan).
 
 Klicka på symbolen för _Cloud apps_ i Alma och klicka sedan på _Libris holdings_. Första gången du använder appen behöver du söka fram den under _Available apps_ och klicka på _install_. Efter det finns den tillgänglig under _Installed apps_.
@@ -16,7 +16,7 @@ Klicka på häftstiftsikonen för att visa Cloud app-fönstret kontinuerligt. De
 
 ### Länkar
 För varje träff från Libris visas länk till den bibliografiska posten som rubrik och länk till bestånd under aktuellt sigel.
-Bild:
+Exempel:
 
 ### Delfält
 För närvarande hämtas och visas information från följande delfält:
@@ -73,9 +73,7 @@ Se även ovan hur matchning mot Libris görs.
 Inget bestånd i Libris hittas för aktuellt ID. Notera att endast konfigurerade sigler kollas.
 
 **No Libris ID found in Alma record**
-Inget 035 alls eller inget Libris/LibrisIII-ID hittas i 035.
+Inget 035 alls eller inget Libris/LibrisIII-ID hittas i 035. Felmeddelandet är vanligt vid sökning på _All titles_ eftersom elektroniskt material oftast saknar motsvarande Libris ID.
 
 *No match for the ID from the Alma record*
-Ingen träff i Libris för aktuellt ID. Vanligaste orsaken vid sökning av tryckt material är nog att odefinierade ID:n i 035 kollas eftersom vissa bibliotek har LibrisIII på det viset. Eftersom andra ID:n kan förekomma ospecificerade i 035 ger ett sådant ID inte alltid träff.
-
-Detta kan också förekomma för elektroniskt material vid sökning på _All titles_ eftersom detta material saknar Libris ID.
+Ingen träff i Libris för aktuellt ID. Vanligaste orsaken vid sökning av tryckt material är nog att odefinierade ID:n i 035 kollas då vissa bibliotek har LibrisIII på det viset, men eftersom andra ID:n kan förekomma ospecificerade i 035 ger ett sådant ID inte alltid träff.
