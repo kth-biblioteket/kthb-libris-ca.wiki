@@ -3,9 +3,9 @@ Cloud appen _Libris holdings_ har utvecklats av KTH:s bibliotek och använder [L
 
 För vyer med bibliografisk information i Alma (träfflista, enskilda poster) söks och visas motsvarande bestånd från Libris.
 
-Eftersom sökningen görs mot Libris är det framförallt sökning på _Physical titles_ och _Physical items_ som ger träffar. _All titles_ går förstås också bra, men ger förmodligen rätt många _No Libris ID found in Alma record_ eftersom även elektroniskt material då inkluderas.
+Eftersom sökningen görs mot Libris är det framförallt sökning på _Physical titles_ och _Physical items_ som ger träffar. _All titles_ går förstås också bra, men ger förmodligen rätt många _No Libris ID found in Alma record_ eftersom elektroniskt material inkluderas.
 
-För att kunna använda _Libris holdings_ behöver Cloud apps vara aktiverat i Alma av systemadministratör och själva appen ska vara konfigurerad (se nedan).
+För att kunna använda _Libris holdings_ behöver Cloud apps vara aktiverat i Alma av systemadministratör och själva appen ska vara konfigurerad enligt nedan.
 
 ## Använda appen
 Klicka på symbolen för _Cloud apps_ i Alma och klicka sedan på _Libris holdings_. Första gången du använder appen behöver du söka fram den under _Available apps_ och klicka på _install_. Efter det finns den tillgänglig under _Installed apps_.
@@ -16,7 +16,8 @@ Klicka på häftstiftsikonen så visas Cloud app-fönstret kontinuerligt. Denna 
 
 ### Länkar
 För varje träff från Libris visas länk till den bibliografiska posten som rubrik och länk till bestånd under aktuellt sigel.
-Exempel:
+
+![Länkar till Libris katalogisering ](https://raw.githubusercontent.com/kth-biblioteket/kthb-libris-ca/main/cloudapp/src/assets/help_2.png)
 
 ### Delfält
 För närvarande hämtas och visas information från följande delfält:
@@ -29,12 +30,12 @@ För närvarande hämtas och visas information från följande delfält:
 * 866 #a
 * 866 #z
 
-Exempel:
+Läs mer om [Libris beståndsregistrering](https://libris.kb.se/katalogisering/help/workflow-holding)
 
-Mer om [Libris beståndsregistrering](https://libris.kb.se/katalogisering/help/workflow-holding)
+![Delfält från beståndspost i Libris](https://raw.githubusercontent.com/kth-biblioteket/kthb-libris-ca/main/cloudapp/src/assets/help_2.png)
 
 ### Nya Metadataeditorn
-Notera att för den nya Metadataeditorn är Cloud app-stödet bristande. Appen "förlorar kontakten" med innehållet i poster som visas. Förbättrat stöd finns enligt Ex Libris i road map och planeras för framtida release.
+Notera att Cloud app-stödet är bristande för den nya Metadataeditorn i Alma. Appen "förlorar kontakten" med innehållet i poster som visas. Förbättrat stöd finns enligt Ex Libris i road map och planeras för framtida release.
 
 I de flesta fall kan du ändå se bestånd från Libris för aktuell post i cloud appen, t.ex. om en träfflista ligger kvar sedan en tidigare sökning. Verifiera att du tittar på rätt post genom att jämföra ID i postens 035-fält och det ID som visas i appen vid _Holdings for ID XXXXXXX_.
 
