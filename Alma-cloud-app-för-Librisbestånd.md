@@ -14,12 +14,14 @@ Klicka på häftstiftsikonen så visas Cloud app-fönstret kontinuerligt. Denna 
 
 [Läs mer om Cloud apps hos Ex Libris](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/050Administration/050Configuring_General_Alma_Functions/Configuring_Cloud_Apps)
 
-### Länkar
-För varje träff från Libris visas länk till den bibliografiska posten som rubrik och länk till bestånd under aktuellt sigel.
+![Aktivera app](https://raw.githubusercontent.com/kth-biblioteket/kthb-libris-ca/main/cloudapp/src/assets/activate_app.png)
 
-![Länkar till Libris katalogisering ](https://raw.githubusercontent.com/kth-biblioteket/kthb-libris-ca/main/cloudapp/src/assets/help_2.png)
+## Länkar till Libris
+För varje träff från Libris i appen visas länk till den bibliografiska posten som rubrik och länk till bestånd under aktuellt sigel:
 
-### Delfält från beståndsposten
+![Länkar till Libris katalogisering ](https://raw.githubusercontent.com/kth-biblioteket/kthb-libris-ca/main/cloudapp/src/assets/holding_links.png)
+
+## Delfält från beståndsposten
 För närvarande hämtas och visas information från följande delfält från beståndsposten i Libris:
 
 * 852 #c
@@ -32,12 +34,16 @@ För närvarande hämtas och visas information från följande delfält från be
 
 Läs mer om [Libris beståndsregistrering](https://libris.kb.se/katalogisering/help/workflow-holding)
 
-![Delfält från beståndspost i Libris](https://raw.githubusercontent.com/kth-biblioteket/kthb-libris-ca/main/cloudapp/src/assets/help_2.png)
+_Exempel på delfält från beståndsposter i Libris:_
 
-### Nya Metadataeditorn
-Notera att Cloud app-stödet är bristande för den nya Metadataeditorn i Alma. Appen "förlorar kontakten" med innehållet i poster som visas. Förbättrat stöd finns enligt Ex Libris i road map och planeras för framtida release.
+![Delfält från beståndsposter i Libris](https://raw.githubusercontent.com/kth-biblioteket/kthb-libris-ca/main/cloudapp/src/assets/holding_details.png)
+
+## Nya Metadataeditorn
+Notera att Cloud app-stödet är bristande i den nya Metadataeditorn i Alma. Appen "förlorar kontakten" med innehållet i poster som visas. Förbättrat stöd finns enligt Ex Libris i road map och är planerat för framtida release.
 
 I de flesta fall kan du ändå se bestånd från Libris för aktuell post i cloud appen, t.ex. om en träfflista ligger kvar sedan en tidigare sökning. Verifiera att du tittar på rätt post genom att jämföra ID i postens 035-fält och det ID som visas i appen vid _Holdings for ID XXXXXXX_.
+
+Den gamla editorn kommer finnas kvar åtminstone fram t.o.m. maj-releasen av Alma.
 
 ## Konfiguration 
 Du behöver vara _General systems administrator_ för att konfigurera appen.
@@ -48,7 +54,7 @@ För att konfigurera:
 * Lägg till information enligt nedan.
 * Klicka på _Save_.
 
-![Klicka på skiftnyckeln för att konfigurera](https://raw.githubusercontent.com/kth-biblioteket/kthb-libris-ca/main/cloudapp/src/assets/help_1.png)
+![Klicka på skiftnyckeln för att konfigurera](https://raw.githubusercontent.com/kth-biblioteket/kthb-libris-ca/main/cloudapp/src/assets/configure_app.png)
 
 ### Sigel
 Klicka på _Add sigel_ och lägg till ditt biblioteks sigler.
@@ -71,10 +77,13 @@ Matchning mot Libris görs på följande sätt:
 Se även ovan hur matchning mot Libris görs.
 
 **No holdings were found for the configured sigels**
+
 Inget bestånd i Libris hittas för aktuellt ID. Notera att endast konfigurerade sigler kollas.
 
 **No Libris ID found in Alma record**
+
 Inget 035 alls eller inget Libris/LibrisIII-ID hittas i 035. Felmeddelandet är vanligt vid sökning på _All titles_ eftersom elektroniskt material oftast saknar motsvarande Libris ID.
 
-*No match for the ID from the Alma record*
+**No match for the ID from the Alma record**
+
 Ingen träff i Libris för aktuellt ID. Vanligaste orsaken vid sökning av tryckt material är nog att odefinierade ID:n i 035 kollas då vissa bibliotek har LibrisIII på det viset, men eftersom andra ID:n kan förekomma ospecificerade i 035 ger ett sådant ID inte alltid träff.
