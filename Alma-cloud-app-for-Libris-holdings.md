@@ -20,6 +20,7 @@ Click on the pin-icon for the Cloud app window to be visible continuously when y
 
 ## Links to Libris
 For each result from Libris, a link to the bibliographic record is displayed as the title and there is also a link to the holdings record below the Library code (Sigel):
+
 ![Links to Libris cataloguing](https://raw.githubusercontent.com/kth-biblioteket/kthb-libris-ca/main/cloudapp/src/assets/holding_links.png)
 
 ## Subfields from holdings records
