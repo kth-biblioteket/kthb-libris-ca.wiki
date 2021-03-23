@@ -5,7 +5,7 @@ För vyer med bibliografisk information i Alma (träfflista, enskilda poster) s�
 
 Eftersom sökningen görs mot Libris är det framförallt sökning på _Physical titles_ och _Physical items_ som ger träffar. _All titles_ går förstås också bra, men ger förmodligen rätt många _No Libris ID found in Alma record_ eftersom elektroniskt material inkluderas.
 
-Notera att vid sökning på _Physical items_ visas f.n en träff per bibliografisk post från Libris, alltså inte en post för varje exemplar i listan.
+Notera att vid sökning på _Physical items_ visas f.n en träff per bibliografisk post från Libris, alltså inte en post för varje exemplar i listan i Alma.
 
 För att kunna använda _Libris holdings_ behöver Cloud apps vara aktiverat i Alma av systemadministratör och själva appen ska vara konfigurerad enligt nedan.
 
