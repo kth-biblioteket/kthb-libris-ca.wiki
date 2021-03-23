@@ -40,7 +40,7 @@ _Exempel på delfält från beståndsposter i Libris:_
 
 ![Delfält från beståndsposter i Libris](https://raw.githubusercontent.com/kth-biblioteket/kthb-libris-ca/main/cloudapp/src/assets/holding_details.png)
 
-##Ta bort från Libris
+## Ta bort från Libris
 Vi undersöker om det går att få in funktion för att gallra bestånd i Libris direkt från beståndsinformationen i appen. Denna funktionalitet finns ännu ej på plats.
 
 ## Nya Metadataeditorn
