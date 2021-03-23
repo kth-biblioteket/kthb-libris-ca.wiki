@@ -38,6 +38,9 @@ _Examples of subfields from holdings records in Libris:_
 
 ![Subfields for holdings in Libris](https://raw.githubusercontent.com/kth-biblioteket/kthb-libris-ca/main/cloudapp/src/assets/holding_details.png)
 
+## Remove holdings from Libris
+We are investigating whether it is possible to get a function for removing holdings information in Libris directly from the app. This functionality is not yet in place.
+
 ## The new Metadata Editor
 Please note that Cloud app support is lacking for the new Metadata Editor in Alma. The app "loses contact" with the contents of the displayed record. According to Ex Libris, improved support for cloud apps in the new metadata editor is on the road map and planned for future releases.
 
