@@ -28,6 +28,7 @@ För närvarande hämtas och visas information från följande delfält från be
 
 * 852 #c
 * 852 #h
+* 852 #i
 * 852 #j
 * 852 #l
 * 852 #t
