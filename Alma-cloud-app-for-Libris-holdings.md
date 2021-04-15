@@ -28,6 +28,7 @@ From the Libris holdings records the following subfields are retrieved and displ
 
 * 852 #c
 * 852 #h
+* 852 #i
 * 852 #j
 * 852 #l
 * 852 #t
