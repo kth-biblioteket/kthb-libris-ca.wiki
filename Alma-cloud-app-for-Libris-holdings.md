@@ -65,6 +65,8 @@ Click _Add Sigel_ and add your library's code.
 
 Note that holdings from Libris are _only_ searched for Library codes that have been added. If holdings are available in Libris, but _configured_ codes (sigel) have no holdings then the message _No holdings were found for the configured seals_ is displayed.
 
+Update 2021-11-23: Now also the Library code in Alma is needed for each sigel! The possibility to edit single sigelitems is now available.
+
 ### Libris URL
 Enter https://libris.kb.se (or for Libris test environment https://libris-qa.kb.se/)
 
