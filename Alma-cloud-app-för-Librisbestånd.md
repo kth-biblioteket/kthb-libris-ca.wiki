@@ -67,7 +67,7 @@ Klicka på _Add sigel_ och lägg till ditt biblioteks sigler.
 
 Notera att bestånd från Libris _endast_ söks för de sigler som har lagts in. Om träff finns i Libris, men _konfigurerade_ sigel inte har något bestånd visas _No holdings were found for the configured sigels_.
 
-Uppdatering 2021-11-23: Ändringar göra att även Library code i Alma behöver läggas in!
+Uppdatering 2021-11-23: Ändringar gör att även Library code i Alma behöver läggas in! Möjlighet att redigera varje sigelpost är nu tillgängligt.
 
 ### Libris URL
 Ange https://libris.kb.se (eller för Libris testmiljö https://libris-qa.kb.se/)
